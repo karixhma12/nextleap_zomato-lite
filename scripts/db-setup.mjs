@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
 
-process.loadEnvFile(".env.local");
+process.loadEnvFile(".env");
 const sql = neon(process.env.DATABASE_URL);
 
 const statements = readFileSync("db/schema.sql", "utf8")
